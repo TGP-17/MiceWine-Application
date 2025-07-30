@@ -8,6 +8,7 @@ import static com.micewine.emu.activities.MainActivity.ACTION_SELECT_ICON;
 import static com.micewine.emu.activities.MainActivity.getNativeResolutions;
 import static com.micewine.emu.activities.MainActivity.preferences;
 import static com.micewine.emu.activities.MainActivity.resolutions16_9;
+import static com.micewine.emu.activities.MainActivity.resolutions18_9;
 import static com.micewine.emu.activities.MainActivity.resolutions4_3;
 import static com.micewine.emu.activities.MainActivity.selectedCpuAffinity;
 import static com.micewine.emu.activities.MainActivity.usrDir;
