@@ -102,7 +102,7 @@ public class EnvVars {
 
         vars.add("VK_ICD_FILENAMES=" + appRootDir + "/vulkan_icd.json");
 
-        vars.add("GALLIUM_DRIVER=zink");
+        vars.add("GALLIUM_DRIVER=freedreno");
         vars.add("TU_DEBUG=" + selectedTuDebugPreset);
         vars.add("ZINK_DEBUG=compact");
         vars.add("ZINK_DESCRIPTORS=lazy");
